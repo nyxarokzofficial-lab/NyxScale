@@ -1,0 +1,1 @@
+# UpScaly - AI Image Upscaler
